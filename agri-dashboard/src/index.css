@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer components {
+  .input-field {
+    @apply w-full border border-gray-300 dark:border-gray-600 rounded-lg px-3 py-2
+           text-sm bg-white dark:bg-gray-700 text-gray-800 dark:text-white
+           focus:outline-none focus:ring-2 focus:ring-green-500 transition-colors;
+  }
+}
+
+html {
+  background-color: #f9fafb;
+}
+
+html.dark {
+  background-color: #0f172a;
+}
